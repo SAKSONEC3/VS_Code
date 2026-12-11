@@ -1,4 +1,5 @@
 #include <iostream>
+#include <windows.h>
 using namespace std;
 
 template <typename T>
@@ -30,6 +31,8 @@ public:
 };
 
 int main() {
+    SetConsoleOutputCP(CP_UTF8);
+    
     UniquePtr<int> number(new int(10));
 
     cout << "Initial value: " << *number.get() << endl;
